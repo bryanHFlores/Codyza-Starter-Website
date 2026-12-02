@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -33,8 +32,13 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <!-- Right - join button -->
+        <!-- Right - join button + dark mode button-->
+        <div class="nav-buttons">
+        <a href="https://www.codyza.com/join#join-top">
         <button id="join-buttonID" class="button join-button">Join</button>
+        </a>
+        <button id="mode-buttonID" class="button mode-button">Dark Mode</button>
+        </div>
     </nav>
 </header>
 
@@ -105,19 +109,31 @@
             <h2>Our Services</h2>
 
             <div class="service-container">
-                <div class="service-card">
-                    <h3>Feature One</h3>
-                    <p>Description of the first feature.</p>
+                <div class="service-card f1">
+                    <h3>Turn your Knowledge into Real Projects</h3>
+                    <p>After learning the fundamentals your next step is applying them.
+                        Instead of taking another course or another certificate, Codyza
+                        gives developers the opportunity to work on practical projects,
+                         developer their skills, and turn what they've learned into something
+                        they can showcase.
+                    </p>
                 </div>
 
-                <div class="service-card">
-                    <h3>Feature Two</h3>
-                    <p>Description of the second feature.</p>
+                <div class="service-card f2">
+                    <h3>Grow Alongside other Developers</h3>
+                    <p>Development is rarely ever a solo experience. Work alongside other
+                         developers, exchange ideas, review eachothers code, and learn different
+                         approaches to solving problems and debugging.
+                    </p>
                 </div>
 
-                <div class="service-card">
-                    <h3>Feature Three</h3>
-                    <p>Description of the third feature.</p>
+                <div class="service-card f3">
+                    <h3>From Planning to Development</h3>
+                    <p>Gain exposure to the different stages of building software,
+                        from planning, to writing code, testing features, and deploying
+                        completed projects. You can also take down bounties which will be
+                        different programs you can code and turn in for exp.
+                    </p>
                 </div>
             </div>
         </section>
@@ -125,14 +141,29 @@
         <!-- Contact Section -->
         <section id="contact">
             <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-card">
+                <h3>Hiring and Talent</h3>
+                <li>hiring@codyza.com</li>
+                </div>
+                <div class="contact-card">
+                <h3>General Questions</h3>
+                <li>team@codyza.com</li>
+                </div>
+                <div class="contact-card">
+                <h3>Instagram</h3>
+                <a href="https://www.instagram.com/codyza_" target="_blank" rel="noopener noreferrer">
+                <li>instagram/codyza_</li>
+                </a>
+                </div>
+                <div class="contact-card">
+                <h3>Github</h3>
+                <a href="https://github.com/codyza-com" target="_blank" rel="noopener noreferrer">
+                <li>Github/codyza-com</li>
+                </a>
+                </div>
 
-            <form id="contact-form">
-                <input type="text" id="name" placeholder="Your Name">
-                <input type="email" id="email" placeholder="Your Email">
-                <textarea id="message" placeholder="Your Message"></textarea>
-
-                <button id="submit-buttonID" class="button submit-button">Submit</button>
-            </form>
+            </div>
         </section>
 
     </main>
