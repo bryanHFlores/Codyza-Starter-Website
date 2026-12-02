@@ -1,0 +1,274 @@
+
+/* Global Styles*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.button{
+    text-align: center;
+    text-decoration: none;
+    transition-duration: 0.5s;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/*Navigation*/
+
+header {
+    width: 100%;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    margin-top: 15px 5%;
+    align-items: center;
+    width: 100%;
+    padding: 10px 30px;
+}
+
+#join-buttonID{
+    border-radius: 10px;
+    align-items: right;
+    width: 100px;
+    height: 50px;
+    justify-self: end;
+}
+.join-button:hover{
+    background-color: darkblue;
+    color:white;
+}
+
+/* Logo */
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.codyza-logo {
+    width: auto;
+    height: auto;
+    max-width: 40px ;
+    max-height: 40px;
+    border-radius: 12px;
+
+}
+
+.logo-container h3 {
+    margin: 0;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+/* =====================
+   Sections
+======================= */
+
+section {
+    padding: 80px 5%;
+}
+
+.hero {
+    text-align: center;
+    justify-self: center;
+    overflow-wrap: break-word;
+}
+
+.hero h1 {
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.2;
+    font-size: 56px;
+    font-family: "Playfair Display";
+}
+.hero p {
+    max-width: 450px;
+    margin: 15px auto;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.project-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.hero-content {
+    flex: 1;
+    word-wrap: normal;
+
+}
+
+.user-projects {
+    width: auto;
+    max-width: 800px;
+    min-width: 500px;
+    height: auto;
+    max-height: 500px;
+    border-radius: 5px;
+}
+
+#start-buttonID {
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+.start-button:hover{
+    background-color: darkblue;
+    color:white;
+}
+/*=================
+About me
+===============*/
+.founder-individual a {
+    color: black;
+    text-decoration: none;
+}
+
+.founders-image{
+    width: 120px;
+    height: 120px;
+    border: 1px solid black;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+   
+}
+.about-container {
+    text-align: center;
+    margin-bottom: 70px;
+
+}
+
+.founder-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+}
+
+.founder-individual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+.founder-individual a:visited {
+    color: black;
+}
+
+.founder-individual a:hover {
+    color: blue;
+}
+#about{
+    background-color: lightgray;
+    text-align: center;
+    padding: 80px 5%;
+    list-style: none;
+
+}
+#about h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+#about h3{
+    text-decoration: none;
+    font-size: 24px;
+}
+
+#about p {
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+/* ============
+   Contact
+================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+input{
+    padding: 12px;
+    font: inherit;
+}
+textarea{
+    padding: 12px;
+    font: inherit;
+}
+#submit-buttonID{
+    border-radius: 5px;
+    padding: 5px;
+    height: 35px;
+    width: 75px;
+}
+.submit-button:hover{
+    background-color: darkblue;
+    color:white;
+}
+
+/* ==========
+   Footer
+=============*/
+
+footer {
+    text-align: right;
+    padding: 20px;
+}
+
+/* =================
+   Responsive Design
+==================*/
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+}
