@@ -15,6 +15,7 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
+    
 }
 
 /*Navigation*/
@@ -28,22 +29,36 @@ header {
 .navbar {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
-    margin-top: 15px 5%;
+    margin-top: 15px;
     align-items: center;
     width: 100%;
     padding: 10px 30px;
+    background-color: antiquewhite;
+    border: 1px black;
+    border-bottom-style: solid;
 }
-
-#join-buttonID{
-    border-radius: 10px;
+.nav-buttons{
     align-items: right;
-    width: 100px;
-    height: 50px;
     justify-self: end;
 }
 .join-button:hover{
     background-color: darkblue;
     color:white;
+}
+.mode-button:hover{
+    background-color: darkblue;
+    color: white;
+}
+
+#join-buttonID{
+    border-radius: 10px;
+    width: 100px;
+    height: 50px;
+}
+#mode-buttonID{
+    border-radius:10px;
+    width: 100px;
+    height: 50px;
 }
 
 /* Logo */
@@ -73,7 +88,7 @@ header {
     display: flex;
     justify-content: center;
     gap: 45px;
-
+    
     list-style: none;
     padding: 0;
     margin: 0;
@@ -93,8 +108,8 @@ section {
 
 .hero {
     text-align: center;
-    justify-self: center;
     overflow-wrap: break-word;
+    background-color: antiquewhite;
 }
 
 .hero h1 {
@@ -117,7 +132,7 @@ section {
     align-items: center;
     justify-content: center;
     gap: 40px;
-
+    
 }
 
 .hero-content {
@@ -129,7 +144,6 @@ section {
 .user-projects {
     width: auto;
     max-width: 800px;
-    min-width: 500px;
     height: auto;
     max-height: 500px;
     border-radius: 5px;
@@ -158,7 +172,6 @@ About me
     border: 1px solid black;
     border-radius: 50%;
     object-fit: cover;
-    flex-wrap: wrap;
     justify-content: flex-start;
    
 }
@@ -172,6 +185,7 @@ About me
     display: flex;
     justify-content: center;
     align-items: flex-start;
+    flex-wrap: wrap;
     gap: 100px;
 }
 
@@ -194,7 +208,9 @@ About me
     text-align: center;
     padding: 80px 5%;
     list-style: none;
-
+    border:1px black;
+    border-top-style: solid;
+    border-bottom-style: solid;
 }
 #about h2 {
     font-size: 36px;
@@ -210,38 +226,52 @@ About me
     max-width: 500px;
     margin: 0 auto;
 }
+/*=============
+Services/features
+===========*/
+
+#services {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-wrap: break-word;
+    border:1px black;
+    border-bottom-style: solid;
+    background-color: antiquewhite;
+}
+
+#services h2 {
+    align-self: center;
+    font-size: 42px;
+}
+
+.service-container {
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+.service-card {
+    border-top-style: solid;
+    width: 25%;
+}
+.service-card h3{
+    font-size: 24px;
+}
+
 
 
 /* ============
    Contact
 ================= */
 
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    max-width: 500px;
+#contact{
+    border: 1px black;
+    border-bottom-style: solid;
 }
-
-input{
-    padding: 12px;
-    font: inherit;
-}
-textarea{
-    padding: 12px;
-    font: inherit;
-}
-#submit-buttonID{
-    border-radius: 5px;
-    padding: 5px;
-    height: 35px;
-    width: 75px;
-}
-.submit-button:hover{
-    background-color: darkblue;
-    color:white;
-}
-
 /* ==========
    Footer
 =============*/
@@ -249,6 +279,46 @@ textarea{
 footer {
     text-align: right;
     padding: 20px;
+}
+
+/* =================
+   Dark Mode
+================= */
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+body.dark-mode .navbar{
+    background-color: #1e1e1e;
+    color: white;   
+}
+
+body.dark-mode .hero {
+    background-color: #252525;
+}
+
+body.dark-mode #services {
+    background-color: #252525;
+}
+
+body.dark-mode #about {
+    background-color: #333333;
+}
+body.dark-mode .founder-individual a:visited {
+    color: white;
+}
+
+body.dark-mode .founder-individual a:hover {
+    color: lightblue;
+}
+body.dark-mode a {
+    color: white;
 }
 
 /* =================
