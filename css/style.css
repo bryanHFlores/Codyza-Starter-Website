@@ -1,0 +1,404 @@
+
+/* Global Styles*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.button{
+    text-align: center;
+    text-decoration: none;
+    transition-duration: 0.5s;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    
+}
+
+/*Navigation*/
+
+header {
+    width: 100%;
+
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+/* Navigation Bar           */
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+    width: 100%;
+    padding: 10px 30px;
+    background-color: lightgray;
+    border: 1px black;
+    border-bottom-style: solid;
+}
+.nav-buttons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-self: end;
+
+}
+.join-button:hover{
+    background-color: darkblue;
+    color:white;
+}
+.mode-button:hover{
+    background-color: darkblue;
+    color: white;
+}
+/*need this for js*/
+#join-buttonID{
+    width: 100px;
+    height: 50px;
+    border-radius: 18px;
+}
+#mode-buttonID{
+    width: 100px;
+    height: 50px;
+    border-radius: 18px;
+}
+
+/* Logo */
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.codyza-logo {
+    width: auto;
+    height: auto;
+    max-width: 40px ;
+    max-height: 40px;
+    border-radius: 12px;
+
+}
+
+.logo-container h3 {
+    margin: 0;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+/* =====================
+   Sections
+======================= */
+
+section {
+    padding: 80px 5%;
+}
+
+.hero {
+    text-align: center;
+    overflow-wrap: break-word;
+    background-color: antiquewhite;
+}
+
+.hero h1 {
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.2;
+    font-size: 56px;
+    font-family: "Playfair Display";
+    flex-wrap: wrap;
+}
+.hero p {
+    max-width: 450px;
+    margin: 15px auto;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 18px;
+    flex-wrap: wrap;
+}
+
+.project-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1;
+    word-wrap: normal;
+
+}
+
+.user-projects {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    max-height: 500px;
+    border-radius: 5px;
+}
+
+#start-buttonID {
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+.start-button:hover{
+    background-color: darkblue;
+    color:white;
+}
+/*=================
+About me
+===============*/
+.founder-individual a {
+    color: black;
+    text-decoration: none;
+}
+
+.founders-image{
+    width: 120px;
+    height: 120px;
+    border: 1px solid black;
+    border-radius: 50%;
+    object-fit: cover;
+    justify-content: flex-start;
+   
+}
+.about-container {
+    text-align: center;
+    margin-bottom: 70px;
+
+}
+
+.founder-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+
+.founder-individual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+.founder-individual a:visited {
+    color: black;
+}
+
+.founder-individual a:hover {
+    color: blue;
+}
+#about{
+    background-color: lightgray;
+    text-align: center;
+    padding: 80px 5%;
+    list-style: none;
+    border:1px black;
+    border-top-style: solid;
+    border-bottom-style: solid;
+}
+#about h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+#about h3{
+    text-decoration: none;
+    font-size: 24px;
+}
+
+#about p {
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+/*=============
+Services/features
+===========*/
+
+#services {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-wrap: break-word;
+    border:1px black;
+    border-bottom-style: solid;
+    background-color: antiquewhite;
+
+}
+
+#services h2 {
+    align-self: center;
+    font-size: 42px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    border-top-style: solid;
+    flex: 1 1 300px;
+}
+.service-card h3{
+    font-size: 24px;
+}
+
+
+
+/* ============
+   Contact
+================= */
+
+#contact{
+    border: 1px black;
+    border-bottom-style: solid;
+    background-color: antiquewhite;
+}
+/* ==========
+   Footer
+=============*/
+
+footer {
+    text-align: right;
+    padding: 5px;
+}
+
+/* =================
+   Dark Mode
+================= */
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+body.dark-mode .navbar{
+    background-color: #333333;
+    color: white;   
+}
+
+body.dark-mode .hero {
+    background-color: #252525;
+}
+
+body.dark-mode #services {
+    background-color: #252525;
+}
+
+body.dark-mode #about {
+    background-color: #333333;
+}
+body.dark-mode .founder-individual a:visited {
+    color: white;
+}
+body.dark-mode .button{
+    background-color: #405675;
+    color: white;
+}
+body.dark-mode .button:hover{
+    background-color: darkgray;
+}
+
+body.dark-mode .founder-individual a:hover {
+    color: lightblue;
+}
+body.dark-mode a {
+    color: white;
+}
+body.dark-mode .menu-toggle{
+    color: white;
+}
+body.dark-mode #contact{
+    background-color: #1e1e1e;
+    color: white;
+}
+body.dark-mode .contact-card a:hover{
+    color: lightblue;
+}
+/* =================
+   Responsive Design
+==================*/
+
+
+@media (max-width: 768px) {
+    .navbar {
+        grid-template-columns: 1fr auto auto;
+        gap: 15px;
+    }
+
+    .logo-container {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .nav-buttons {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+    }
+    .menu-toggle.close {
+    font-size: 30px;
+    }
+    .menu-toggle {
+        grid-column: 3;
+        grid-row: 1;
+        display: block;
+        height: 80px;
+        width: 80px;
+        font-size: 72px;
+        margin-bottom: 20px;
+        background: transparent;
+        border: transparent;
+    }
+
+    .nav-links {
+        display: none;
+        grid-column: 1 / -1;    
+        grid-row: 2;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+    
+}
